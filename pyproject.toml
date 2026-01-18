@@ -1,0 +1,10 @@
+[project]
+name = "module-1-homework"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.0.0",
+    "sqlalchemy>=2.0.0",
+    "psycopg2-binary>=2.9.0",
+    "pyarrow>=14.0.0",
+]
